@@ -105,11 +105,11 @@
       "summary": "Document and text editor",
       "repo": "storytold/wordcraft",
       "versions": {
-        "0.19.1": {
-          "tag": "v0.19.1",
-          "file": "wordcraft-0.19.1-linux-x86_64.AppImage",
+        "0.20.1": {
+          "tag": "v0.20.1",
+          "file": "wordcraft-0.20.1-linux-x86_64.AppImage",
           "bin": "wordcraft",
-          "hash": "sha256-EBdv+ouLTg0phRbGVrIBlZu4KARE8FnXuIOLamkVkN4="
+          "hash": "sha256-STdTfzVqrCuZSNuVyR4z5uZNUMTL2a338a+giNd/T8A="
         }
       }
     },
@@ -222,11 +222,11 @@
       "summary": "Parametric 3D CAD",
       "repo": "tangency-labs/solidcraft",
       "versions": {
-        "0.54.1": {
-          "tag": "v0.54.1",
-          "file": "solidcraft-0.54.1-linux-x86_64.AppImage",
+        "0.55.0": {
+          "tag": "v0.55.0",
+          "file": "solidcraft-0.55.0-linux-x86_64.AppImage",
           "bin": "solidcraft",
-          "hash": "sha256-FPCuBMZNQb4UF/jNUs9TsH2IYxva637xMDweV6Xl0ts="
+          "hash": "sha256-TMFzA4DvI4tT+Ryr+hJaENPe7tlyHr2sm7COOWgrpdI="
         }
       }
     },
