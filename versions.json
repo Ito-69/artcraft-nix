@@ -79,11 +79,11 @@
       "summary": "Edit photos and layered Photoshop documents",
       "repo": "storytold/photocraft",
       "versions": {
-        "0.23.1": {
-          "tag": "v0.23.1",
-          "file": "photocraft-0.23.1-linux-x86_64.AppImage",
+        "0.24.1": {
+          "tag": "v0.24.1",
+          "file": "photocraft-0.24.1-linux-x86_64.AppImage",
           "bin": "photocraft",
-          "hash": "sha256-BXR7PlJ+HgoMHeOZcDYc84yPyn6NPjYB7yCC+w5t0X8="
+          "hash": "sha256-8x9cu4+Abx4p55ibAGUziJHpteu2zfvxUAH5IDXGzhU="
         }
       }
     },
@@ -222,11 +222,11 @@
       "summary": "Parametric 3D CAD",
       "repo": "tangency-labs/solidcraft",
       "versions": {
-        "0.55.0": {
-          "tag": "v0.55.0",
-          "file": "solidcraft-0.55.0-linux-x86_64.AppImage",
+        "0.56.0": {
+          "tag": "v0.56.0",
+          "file": "solidcraft-0.56.0-linux-x86_64.AppImage",
           "bin": "solidcraft",
-          "hash": "sha256-TMFzA4DvI4tT+Ryr+hJaENPe7tlyHr2sm7COOWgrpdI="
+          "hash": "sha256-aLoWS+vdyrO4teMxdbnHPbV9xr3VRBEppVutEC84+Dg="
         }
       }
     },
