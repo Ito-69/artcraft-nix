@@ -170,11 +170,11 @@
       "summary": "Collaborative interface design",
       "repo": "storytold/figcraft",
       "versions": {
-        "0.20.0": {
-          "tag": "v0.20.0",
-          "file": "figcraft-0.20.0-linux-x86_64.AppImage",
+        "0.21.0": {
+          "tag": "v0.21.0",
+          "file": "figcraft-0.21.0-linux-x86_64.AppImage",
           "bin": "figcraft",
-          "hash": "sha256-7qjc0R92fsKsmjAnIcuIIo/TNB2FXJeOK4j/GX1ETAg="
+          "hash": "sha256-y7pC5vkXPGjnbbv7weoI4L6XNhkbh2NTrjnpbg5EHic="
         }
       }
     },
@@ -222,11 +222,11 @@
       "summary": "Parametric 3D CAD",
       "repo": "tangency-labs/solidcraft",
       "versions": {
-        "0.65.0": {
-          "tag": "v0.65.0",
-          "file": "solidcraft-0.65.0-linux-x86_64.AppImage",
+        "0.66.0": {
+          "tag": "v0.66.0",
+          "file": "solidcraft-0.66.0-linux-x86_64.AppImage",
           "bin": "solidcraft",
-          "hash": "sha256-FZnqxYcEHCJgggbLaXLzFPdvduVwlpUiQF7Af2wA204="
+          "hash": "sha256-SP7nDNwSenQZGbn/hHOnbqSu8Cf01WtWG2O8auCKXbE="
         }
       }
     },
