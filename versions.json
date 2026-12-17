@@ -92,11 +92,11 @@
       "summary": "Draw and edit vector illustrations, SVG and PDF",
       "repo": "storytold/vectorcraft",
       "versions": {
-        "0.25.3": {
-          "tag": "v0.25.3",
-          "file": "vectorcraft-0.25.3-linux-x86_64.AppImage",
+        "0.26.0": {
+          "tag": "v0.26.0",
+          "file": "vectorcraft-0.26.0-linux-x86_64.AppImage",
           "bin": "vectorcraft",
-          "hash": "sha256-3gewiNVkW1x5t0c/FYQTd8ga3krgGG3Gw2SkfNknF0Q="
+          "hash": "sha256-kar6p41Xpb9p0kmYHmuyqzwOR5b+J4lFaUqyzfZJxVg="
         }
       }
     },
@@ -144,11 +144,11 @@
       "summary": "CAD & 3D solid modeling",
       "repo": "storytold/cadcraft",
       "versions": {
-        "0.21.0": {
-          "tag": "v0.21.0",
-          "file": "cadcraft-0.21.0-linux-x86_64.AppImage",
+        "0.22.1": {
+          "tag": "v0.22.1",
+          "file": "cadcraft-0.22.1-linux-x86_64.AppImage",
           "bin": "cadcraft",
-          "hash": "sha256-/0EjR48Y5afp0GeMHdkTHt5yho8r/UIB4JuJvpxcde4="
+          "hash": "sha256-KbtnJT6MpeB7YIRVom6mKpLWo+8d+gBxHTZp7mtKyPs="
         }
       }
     },
