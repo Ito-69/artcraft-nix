@@ -222,11 +222,11 @@
       "summary": "Parametric 3D CAD",
       "repo": "tangency-labs/solidcraft",
       "versions": {
-        "0.66.0": {
-          "tag": "v0.66.0",
-          "file": "solidcraft-0.66.0-linux-x86_64.AppImage",
+        "0.67.1": {
+          "tag": "v0.67.1",
+          "file": "solidcraft-0.67.1-linux-x86_64.AppImage",
           "bin": "solidcraft",
-          "hash": "sha256-SP7nDNwSenQZGbn/hHOnbqSu8Cf01WtWG2O8auCKXbE="
+          "hash": "sha256-Zl+tufPbG/IKzdla4ZeMn96TKe8Ov3jOYXd1YE3k938="
         }
       }
     },
@@ -261,6 +261,12 @@
           "hash": "sha256-L27QHg5P+hfF13EieDYRPgMjqAbuCn2L41MKAAMiyRE="
         }
       }
+    },
+    "fontcraft": {
+      "title": "FontCraft",
+      "summary": "Cross-platform font manager for the Craft Apps",
+      "repo": "storytold/fontcraft",
+      "versions": {}
     }
   }
 }
