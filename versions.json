@@ -92,11 +92,11 @@
       "summary": "Draw and edit vector illustrations, SVG and PDF",
       "repo": "storytold/vectorcraft",
       "versions": {
-        "0.26.0": {
-          "tag": "v0.26.0",
-          "file": "vectorcraft-0.26.0-linux-x86_64.AppImage",
+        "0.27.0": {
+          "tag": "v0.27.0",
+          "file": "vectorcraft-0.27.0-linux-x86_64.AppImage",
           "bin": "vectorcraft",
-          "hash": "sha256-kar6p41Xpb9p0kmYHmuyqzwOR5b+J4lFaUqyzfZJxVg="
+          "hash": "sha256-H5nN5jWGRkmxZkAFke9amK8WF6h5ZmtahfNZsJD8XyU="
         }
       }
     },
@@ -222,11 +222,11 @@
       "summary": "Parametric 3D CAD",
       "repo": "tangency-labs/solidcraft",
       "versions": {
-        "0.68.0": {
-          "tag": "v0.68.0",
-          "file": "solidcraft-0.68.0-linux-x86_64.AppImage",
+        "0.69.1": {
+          "tag": "v0.69.1",
+          "file": "solidcraft-0.69.1-linux-x86_64.AppImage",
           "bin": "solidcraft",
-          "hash": "sha256-Pn+SmC7pH+viFaEjEzYvXRE6JgHtDwmqE/bAFq1QOeM="
+          "hash": "sha256-M/YhqsDjDBOlslFpu8FWXwYX0MAMtGGzPxPgqrBHKXQ="
         }
       }
     },
