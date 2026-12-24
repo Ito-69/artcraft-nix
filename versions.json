@@ -105,11 +105,11 @@
       "summary": "Document and text editor",
       "repo": "storytold/wordcraft",
       "versions": {
-        "0.21.0": {
-          "tag": "v0.21.0",
-          "file": "wordcraft-0.21.0-linux-x86_64.AppImage",
+        "0.22.0": {
+          "tag": "v0.22.0",
+          "file": "wordcraft-0.22.0-linux-x86_64.AppImage",
           "bin": "wordcraft",
-          "hash": "sha256-yu6rLrOOsom1VmcMVl95K62Y/+WH26BF96fCgeEH+GM="
+          "hash": "sha256-l24q72pzw3KZJ8tRS4KWj/FvFxCTL48t7WzJfTJ33Xs="
         }
       }
     },
@@ -222,11 +222,11 @@
       "summary": "Parametric 3D CAD",
       "repo": "tangency-labs/solidcraft",
       "versions": {
-        "0.70.0": {
-          "tag": "v0.70.0",
-          "file": "solidcraft-0.70.0-linux-x86_64.AppImage",
+        "0.71.0": {
+          "tag": "v0.71.0",
+          "file": "solidcraft-0.71.0-linux-x86_64.AppImage",
           "bin": "solidcraft",
-          "hash": "sha256-w4FKLSu2Ne1lJsUFwSM2e5rQPqGGLbaNLGOy6+QLLT0="
+          "hash": "sha256-nxLkQN4a7sm753fNFYl3wRCOTRDT1wxfC8G7A+KCWFE="
         }
       }
     },
@@ -266,7 +266,14 @@
       "title": "FontCraft",
       "summary": "Cross-platform font manager for the Craft Apps",
       "repo": "storytold/fontcraft",
-      "versions": {}
+      "versions": {
+        "0.2.0": {
+          "tag": "v0.2.0",
+          "file": "fontcraft-0.2.0-linux-x86_64.AppImage",
+          "bin": "fontcraft",
+          "hash": "sha256-eYLuXc/m5wXOOUtNGvYPUIq/fJUBEos3uaENF59iQQ0="
+        }
+      }
     },
     "stencilcraft": {
       "title": "StencilCraft",
