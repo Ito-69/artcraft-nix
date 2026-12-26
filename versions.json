@@ -118,11 +118,11 @@
       "summary": "Presentation editor",
       "repo": "storytold/deckcraft",
       "versions": {
-        "0.20.0": {
-          "tag": "v0.20.0",
-          "file": "deckcraft-0.20.0-linux-x86_64.AppImage",
+        "0.21.0": {
+          "tag": "v0.21.0",
+          "file": "deckcraft-0.21.0-linux-x86_64.AppImage",
           "bin": "deckcraft",
-          "hash": "sha256-VTQ/s7Lcsf/KNWI7D4Mhze5ZY57frSxmowv7qWAFjtA="
+          "hash": "sha256-62irEih+EsbS/5sqjNkoqUT2LjGHYvjMdNeQN6JM3dM="
         }
       }
     },
@@ -222,11 +222,11 @@
       "summary": "Parametric 3D CAD",
       "repo": "tangency-labs/solidcraft",
       "versions": {
-        "0.72.0": {
-          "tag": "v0.72.0",
-          "file": "solidcraft-0.72.0-linux-x86_64.AppImage",
+        "0.73.0": {
+          "tag": "v0.73.0",
+          "file": "solidcraft-0.73.0-linux-x86_64.AppImage",
           "bin": "solidcraft",
-          "hash": "sha256-NviSSsCkxH2cz9O5/L7yKJ+AunfDDUM3F+A9KcdyKOg="
+          "hash": "sha256-ez1R8ACCrUl4DbD53rI/kx9BxawIBvUdwkkebCnRqAU="
         }
       }
     },
