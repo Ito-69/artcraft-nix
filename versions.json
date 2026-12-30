@@ -222,11 +222,11 @@
       "summary": "Parametric 3D CAD",
       "repo": "tangency-labs/solidcraft",
       "versions": {
-        "0.76.0": {
-          "tag": "v0.76.0",
-          "file": "solidcraft-0.76.0-linux-x86_64.AppImage",
+        "0.77.0": {
+          "tag": "v0.77.0",
+          "file": "solidcraft-0.77.0-linux-x86_64.AppImage",
           "bin": "solidcraft",
-          "hash": "sha256-umbfrSlKyewfiMipmPgz9vH+822/5Y51Xg2Yzvt2mIs="
+          "hash": "sha256-tm2KyiHg5GnNw0MRygbdHeLM+Tcv2LPXfQ/7qzT4U10="
         }
       }
     },
@@ -254,11 +254,11 @@
       "summary": "An open-source 2D animation editor written from scratch in pure Rust",
       "repo": "storytold/anicraft",
       "versions": {
-        "0.3.0": {
-          "tag": "v0.3.0",
-          "file": "anicraft-0.3.0-linux-x86_64.AppImage",
+        "0.4.0": {
+          "tag": "v0.4.0",
+          "file": "anicraft-0.4.0-linux-x86_64.AppImage",
           "bin": "anicraft",
-          "hash": "sha256-L27QHg5P+hfF13EieDYRPgMjqAbuCn2L41MKAAMiyRE="
+          "hash": "sha256-XgaZrkx6kezqOcBQkejXfLAtVkD3zXtcgXuRY1T5y4g="
         }
       }
     },
