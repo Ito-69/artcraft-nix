@@ -209,11 +209,11 @@
       "summary": "Understand how any software works and craft your own",
       "repo": "storytold/craft-anything",
       "versions": {
-        "0.7.0": {
-          "tag": "v0.7.0",
-          "file": "craft-anything-0.7.0-linux-x86_64.AppImage",
+        "0.8.0": {
+          "tag": "v0.8.0",
+          "file": "craft-anything-0.8.0-linux-x86_64.AppImage",
           "bin": "craft-anything",
-          "hash": "sha256-YnHLUmD5PA0cjop4u/YlI0fPc/WeInNMjhkF5IJlWGQ="
+          "hash": "sha256-ft8sTJUJ4sVKe9S3IdF4SjvJWkDJt/u7x5pHILPMs2I="
         }
       }
     },
@@ -222,11 +222,11 @@
       "summary": "Parametric 3D CAD",
       "repo": "tangency-labs/solidcraft",
       "versions": {
-        "0.78.0": {
-          "tag": "v0.78.0",
-          "file": "solidcraft-0.78.0-linux-x86_64.AppImage",
+        "0.79.0": {
+          "tag": "v0.79.0",
+          "file": "solidcraft-0.79.0-linux-x86_64.AppImage",
           "bin": "solidcraft",
-          "hash": "sha256-4jeYPtiXyzbYFZWTZdD0aYxEWTUWTOvc4rOEk539aGE="
+          "hash": "sha256-k6pmshLopCdjfGh+DMFflxdFSmVqsaCarCmIJR6aGUI="
         }
       }
     },
