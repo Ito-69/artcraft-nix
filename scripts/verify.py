@@ -17,6 +17,7 @@ KNOWN_LIBS = {
     "libX11", "libX11-xcb", "libxcb", "libXcursor", "libXi",
     "libXrender", "libxkbcommon", "libxkbcommon-x11",
     "libfontconfig",
+    "libnssckbi",
     "libva", "libva-drm",
     "libcuda", "libnvcuvid", "libnvidia-encode",
     "library",
@@ -28,6 +29,8 @@ KNOWN_LIBS = {
 FALSE_POSITIVES = {
     "craft-anything": {"libapp", "libflutter", "libflutter_linux_gtk", "liblog", "libunity", "libunityplayer"},
     "lightcraft": {"librationview"},
+    # glTF extension names run together ("...KHR_materials_sheen.so...").
+    "texturecraft": {"library_geometriKHR_materials_shfo"},
 }
 # The last "lib" before ".so": binaries also embed distro package hints that
 # run together (e.g. "libvulkan1vulkan-loaderlibEGL.so.1").

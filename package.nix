@@ -19,6 +19,7 @@
   dbus,
   fontconfig,
   libGL,
+  nss,
   vulkan-loader,
   wayland,
   libx11,
@@ -54,11 +55,14 @@ stdenv.mkDerivation {
   };
 
   nativeBuildInputs = [ autoPatchelfHook makeWrapper ];
-  buildInputs = [ stdenv.cc.cc.lib alsa-lib ];
+  # dbus: some apps (StencilCraft) link it directly instead of dlopen()ing it.
+  buildInputs = [ stdenv.cc.cc.lib alsa-lib dbus ];
   runtimeDependencies = [
     dbus
     fontconfig
     libGL
+    # MailCraft loads NSS's builtin root certificates (libnssckbi) for TLS.
+    (lib.getLib nss)
     vulkan-loader
     wayland
     libx11
