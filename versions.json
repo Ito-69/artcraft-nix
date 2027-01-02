@@ -222,11 +222,11 @@
       "summary": "Parametric 3D CAD",
       "repo": "tangency-labs/solidcraft",
       "versions": {
-        "0.79.0": {
-          "tag": "v0.79.0",
-          "file": "solidcraft-0.79.0-linux-x86_64.AppImage",
+        "0.80.0": {
+          "tag": "v0.80.0",
+          "file": "solidcraft-0.80.0-linux-x86_64.AppImage",
           "bin": "solidcraft",
-          "hash": "sha256-k6pmshLopCdjfGh+DMFflxdFSmVqsaCarCmIJR6aGUI="
+          "hash": "sha256-KCZY3z48YuOX3/qEeMeezH8D3lolR2kVKRHySWRXgHA="
         }
       }
     },
